@@ -1,0 +1,12 @@
+{
+  "relationships": [
+    {
+      "schemaName": "mgs_ActividadCompromiso_Actividad",
+      "lookup": "mgs_actividadid"
+    },
+    {
+      "schemaName": "mgs_ActividadCompromiso_Compromiso",
+      "lookup": "mgs_compromisoid"
+    }
+  ]
+}
