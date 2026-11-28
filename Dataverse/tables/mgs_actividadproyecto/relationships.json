@@ -1,0 +1,12 @@
+{
+  "relationships": [
+    {
+      "schemaName": "mgs_ActividadProyecto_Actividad",
+      "lookup": "mgs_actividadid"
+    },
+    {
+      "schemaName": "mgs_ActividadProyecto_Proyecto",
+      "lookup": "mgs_proyectoid"
+    }
+  ]
+}
