@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {
+      "name": "Centro Activo",
+      "condition": "mgs_activo = true"
+    }
+  ]
+}
