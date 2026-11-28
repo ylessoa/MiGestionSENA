@@ -1,0 +1,10 @@
+{
+  "name": "Dashboard Supervisor",
+  "widgets": [
+    "Contratistas Supervisados",
+    "Obligaciones Contractuales",
+    "Obligaciones por Vencer",
+    "Cumplimiento Contractual",
+    "Evidencias por Contratista"
+  ]
+}
