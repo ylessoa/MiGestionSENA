@@ -1,7 +1,21 @@
 {
   "solution": "MiGestionSENA",
   "publisher": "mgs",
+  "publisherPrefix": "mgs",
   "version": "1.0.0.0",
+
+  "managed": {
+    "dev": false,
+    "test": true,
+    "prod": true
+  },
+
+  "components": {
+    "tables": 13,
+    "choices": 5,
+    "securityRoles": 6,
+    "environmentVariables": 8
+  },
 
   "requiredComponents": {
     "choices": [
