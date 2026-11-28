@@ -1,0 +1,14 @@
+{
+  "appName": "Administración MiGestionSENA",
+  "schemaName": "mgs_admin_app",
+  "version": "1.0.0.0",
+  "type": "ModelDriven",
+  "solution": "MiGestionSENA",
+  "sitemap": "mgs_sitemap",
+  "securityRoles": [
+    "mgs_administrador",
+    "mgs_coordinador",
+    "mgs_supervisor",
+    "mgs_auditor"
+  ]
+}
