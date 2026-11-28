@@ -1,0 +1,12 @@
+{
+  "relationships": [
+    {
+      "schemaName": "mgs_ActividadObligacion_Actividad",
+      "lookup": "mgs_actividadid"
+    },
+    {
+      "schemaName": "mgs_ActividadObligacion_Obligacion",
+      "lookup": "mgs_obligacionid"
+    }
+  ]
+}
