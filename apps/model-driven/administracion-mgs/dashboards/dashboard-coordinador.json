@@ -1,0 +1,11 @@
+{
+  "name": "Dashboard Coordinador",
+  "widgets": [
+    "Actividades Pendientes",
+    "Actividades Próximas a Vencer",
+    "Proyectos en Riesgo",
+    "Compromisos con Bajo Avance",
+    "Obligaciones Pendientes",
+    "Evidencias Faltantes"
+  ]
+}
