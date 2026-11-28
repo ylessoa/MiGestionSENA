@@ -1,0 +1,9 @@
+{
+  "name": "MGS - Carga Evidencias",
+  "trigger": "Nueva evidencia",
+  "actions": [
+    "Guardar archivo SharePoint",
+    "Actualizar URL",
+    "Actualizar Dataverse"
+  ]
+}
