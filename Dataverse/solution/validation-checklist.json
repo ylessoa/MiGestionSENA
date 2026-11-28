@@ -1,0 +1,14 @@
+{
+  "validationChecklist": [
+    "GlobalChoices",
+    "EnvironmentVariables",
+    "Tables",
+    "AlternateKeys",
+    "Relationships",
+    "Forms",
+    "Views",
+    "BusinessRules",
+    "SecurityRoles",
+    "ModelDrivenApp"
+  ]
+}
