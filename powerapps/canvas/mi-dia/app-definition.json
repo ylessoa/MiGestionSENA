@@ -1,0 +1,10 @@
+{
+  "appName": "MGS - Mi Día",
+  "version": "1.0.0.0",
+  "datasource": "Dataverse",
+  "entities": [
+    "mgs_actividad",
+    "mgs_evidencia",
+    "mgs_usuario"
+  ]
+}
