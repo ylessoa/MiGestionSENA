@@ -1,0 +1,10 @@
+{
+  "name": "MGS - Sincronización Entra ID",
+  "frequency": "Cada 6 horas",
+  "actions": [
+    "Consultar Entra ID",
+    "Sincronizar usuarios",
+    "Actualizar dependencias",
+    "Actualizar roles"
+  ]
+}
