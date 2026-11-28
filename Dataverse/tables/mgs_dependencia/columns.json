@@ -1,0 +1,25 @@
+{
+  "columns": [
+    {
+      "schemaName": "mgs_codigodependencia",
+      "type": "Text",
+      "required": true,
+      "maxLength": 50
+    },
+    {
+      "schemaName": "mgs_nombre",
+      "type": "Text",
+      "required": true,
+      "maxLength": 250
+    },
+    {
+      "schemaName": "mgs_centroformacionid",
+      "type": "Lookup",
+      "target": "mgs_centroformacion"
+    },
+    {
+      "schemaName": "mgs_activo",
+      "type": "Boolean"
+    }
+  ]
+}
