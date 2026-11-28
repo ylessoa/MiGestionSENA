@@ -1,0 +1,9 @@
+{
+  "relationships": [
+    {
+      "schemaName": "mgs_Dependencia_mgs_Usuario",
+      "type": "ManyToOne",
+      "lookup": "mgs_dependenciaid"
+    }
+  ]
+}
