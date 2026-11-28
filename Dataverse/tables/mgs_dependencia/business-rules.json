@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {
+      "name": "Dependencia Activa",
+      "condition": "mgs_activo = true"
+    }
+  ]
+}
