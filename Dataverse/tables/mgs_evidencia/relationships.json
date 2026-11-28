@@ -1,0 +1,14 @@
+{
+  "relationships": [
+    {
+      "schemaName": "mgs_Actividad_mgs_Evidencia",
+      "type": "ManyToOne",
+      "lookup": "mgs_actividadid"
+    },
+    {
+      "schemaName": "mgs_Usuario_mgs_Evidencia",
+      "type": "ManyToOne",
+      "lookup": "mgs_cargadoporid"
+    }
+  ]
+}
