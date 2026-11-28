@@ -1,0 +1,14 @@
+{
+  "solution": "MiGestionSENA",
+  "publisher": "mgs",
+  "version": "1.0.0.0",
+  "tables": 13,
+  "choices": 5,
+  "securityRoles": 6,
+  "environmentVariables": 8,
+  "relationships": {
+    "oneToMany": 8,
+    "manyToMany": 3
+  },
+  "status": "ReadyForBuild"
+}
