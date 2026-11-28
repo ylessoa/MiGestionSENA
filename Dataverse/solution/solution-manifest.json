@@ -2,12 +2,101 @@
   "solution": "MiGestionSENA",
   "publisher": "mgs",
   "version": "1.0.0.0",
-  "tables": 13,
-  "choices": 5,
-  "relationships": {
-    "oneToMany": 8,
-    "manyToMany": 3
+
+  "requiredComponents": {
+    "choices": [
+      "mgs_clasevinculacion",
+      "mgs_prioridad",
+      "mgs_estadoactividad",
+      "mgs_tipodocumento",
+      "mgs_accionauditoria"
+    ],
+    "tables": [
+      "mgs_centroformacion",
+      "mgs_dependencia",
+      "mgs_usuario",
+      "mgs_proyecto",
+      "mgs_actividad",
+      "mgs_compromisodesempeno",
+      "mgs_obligacioncontractual",
+      "mgs_evidencia",
+      "mgs_diariogestion",
+      "mgs_auditoria",
+      "mgs_actividadproyecto",
+      "mgs_actividadcompromiso",
+      "mgs_actividadobligacion"
+    ],
+    "roles": [
+      "mgs_administrador",
+      "mgs_coordinador",
+      "mgs_supervisor",
+      "mgs_funcionario",
+      "mgs_contratista",
+      "mgs_auditor"
+    ]
   },
-  "securityRoles": 6,
-  "environmentVariables": 8
+
+  "deploymentSequence": [
+    {
+      "order": 1,
+      "component": "GlobalChoices"
+    },
+    {
+      "order": 2,
+      "component": "EnvironmentVariables"
+    },
+    {
+      "order": 3,
+      "component": "Tables"
+    },
+    {
+      "order": 4,
+      "component": "Relationships"
+    },
+    {
+      "order": 5,
+      "component": "BusinessRules"
+    },
+    {
+      "order": 6,
+      "component": "Forms"
+    },
+    {
+      "order": 7,
+      "component": "Views"
+    },
+    {
+      "order": 8,
+      "component": "SecurityRoles"
+    },
+    {
+      "order": 9,
+      "component": "ModelDrivenApp"
+    },
+    {
+      "order": 10,
+      "component": "CanvasApp"
+    },
+    {
+      "order": 11,
+      "component": "CloudFlows"
+    },
+    {
+      "order": 12,
+      "component": "PowerBI"
+    }
+  ],
+
+  "validationChecklist": [
+    "GlobalChoices",
+    "EnvironmentVariables",
+    "Tables",
+    "AlternateKeys",
+    "Relationships",
+    "Forms",
+    "Views",
+    "BusinessRules",
+    "SecurityRoles",
+    "ModelDrivenApp"
+  ]
 }
