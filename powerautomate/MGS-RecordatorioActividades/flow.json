@@ -1,0 +1,9 @@
+{
+  "name": "MGS - Recordatorio Actividades",
+  "frequency": "Diaria",
+  "actions": [
+    "Consultar actividades por vencer",
+    "Enviar correo Outlook",
+    "Actualizar seguimiento"
+  ]
+}
