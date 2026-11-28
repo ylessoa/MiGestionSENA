@@ -1,0 +1,11 @@
+{
+  "name": "MGS - Registro Auditoría",
+  "trigger": [
+    "Create",
+    "Update",
+    "Delete"
+  ],
+  "actions": [
+    "Registrar evento en mgs_auditoria"
+  ]
+}
