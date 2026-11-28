@@ -1,0 +1,11 @@
+{
+  "name": "Dashboard Administrador",
+  "widgets": [
+    "Usuarios Activos",
+    "Actividades Pendientes",
+    "Proyectos Activos",
+    "Compromisos Vigentes",
+    "Obligaciones Vigentes",
+    "Evidencias Registradas"
+  ]
+}
