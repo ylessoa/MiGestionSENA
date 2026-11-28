@@ -1,0 +1,9 @@
+{
+  "relationships": [
+    {
+      "schemaName": "mgs_Usuario_mgs_Obligacion",
+      "type": "ManyToOne",
+      "lookup": "mgs_responsableid"
+    }
+  ]
+}
