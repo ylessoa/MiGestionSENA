@@ -1,0 +1,10 @@
+{
+  "relationships": [
+    {
+      "schemaName": "mgs_CentroFormacion_mgs_Dependencia",
+      "type": "OneToMany",
+      "parent": "mgs_centroformacion",
+      "lookup": "mgs_centroformacionid"
+    }
+  ]
+}
