@@ -1,0 +1,9 @@
+{
+  "relationships": [
+    {
+      "schemaName": "mgs_Usuario_mgs_DiarioGestion",
+      "type": "ManyToOne",
+      "lookup": "mgs_usuarioid"
+    }
+  ]
+}
