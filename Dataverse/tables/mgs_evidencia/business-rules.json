@@ -1,0 +1,10 @@
+{
+  "rules": [
+    {
+      "name": "URL SharePoint Obligatoria",
+      "required": [
+        "mgs_sharepointurl"
+      ]
+    }
+  ]
+}
