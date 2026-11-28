@@ -1,0 +1,9 @@
+{
+  "relationships": [
+    {
+      "schemaName": "mgs_CentroFormacion_mgs_Dependencia",
+      "type": "OneToMany",
+      "relatedEntity": "mgs_dependencia"
+    }
+  ]
+}
