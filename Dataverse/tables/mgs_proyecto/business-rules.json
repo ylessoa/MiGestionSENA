@@ -1,8 +1,7 @@
 {
   "rules": [
     {
-      "name": "Avance Proyecto",
-      "condition": "0 <= mgs_avance <= 100"
+      "name": "Avance Proyecto Entre 0 y 100"
     }
   ]
 }
