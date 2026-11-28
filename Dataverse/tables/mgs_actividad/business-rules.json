@@ -4,5 +4,11 @@
       "name": "Avance Válido",
       "condition": "0 <= mgs_avance <= 100"
     }
+  {
+      "name": "Avance Entre 0 y 100"
+    },
+    {
+      "name": "Fecha Vencimiento Mayor o Igual Fecha Actividad"
+    }
   ]
 }
