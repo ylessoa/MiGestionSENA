@@ -1,0 +1,44 @@
+{
+  "areas": [
+    {
+      "name": "Administración",
+      "groups": [
+        {
+          "name": "Estructura Organizacional",
+          "entities": [
+            "mgs_centroformacion",
+            "mgs_dependencia",
+            "mgs_usuario"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gestión",
+      "groups": [
+        {
+          "name": "Planeación",
+          "entities": [
+            "mgs_actividad",
+            "mgs_proyecto",
+            "mgs_compromisodesempeno",
+            "mgs_obligacioncontractual",
+            "mgs_evidencia"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Seguimiento",
+      "groups": [
+        {
+          "name": "Control",
+          "entities": [
+            "mgs_diariogestion",
+            "mgs_auditoria"
+          ]
+        }
+      ]
+    }
+  ]
+}
