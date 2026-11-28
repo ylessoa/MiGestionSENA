@@ -1,0 +1,14 @@
+{
+  "columns": [
+    {
+      "schemaName": "mgs_actividadid",
+      "type": "Lookup",
+      "target": "mgs_actividad"
+    },
+    {
+      "schemaName": "mgs_proyectoid",
+      "type": "Lookup",
+      "target": "mgs_proyecto"
+    }
+  ]
+}
