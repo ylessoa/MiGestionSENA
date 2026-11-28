@@ -1,0 +1,17 @@
+{
+  "deploymentSequence": [
+    "GlobalChoices",
+    "EnvironmentVariables",
+    "Tables",
+    "AlternateKeys",
+    "Relationships",
+    "BusinessRules",
+    "Forms",
+    "Views",
+    "SecurityRoles",
+    "ModelDrivenApp",
+    "CanvasApp",
+    "CloudFlows",
+    "PowerBI"
+  ]
+}
