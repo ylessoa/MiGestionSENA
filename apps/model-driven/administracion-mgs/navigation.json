@@ -1,0 +1,29 @@
+{
+  "navigation": [
+    {
+      "group": "Administración",
+      "items": [
+        "mgs_centroformacion",
+        "mgs_dependencia",
+        "mgs_usuario"
+      ]
+    },
+    {
+      "group": "Gestión",
+      "items": [
+        "mgs_actividad",
+        "mgs_proyecto",
+        "mgs_compromisodesempeno",
+        "mgs_obligacioncontractual",
+        "mgs_evidencia"
+      ]
+    },
+    {
+      "group": "Seguimiento",
+      "items": [
+        "mgs_diariogestion",
+        "mgs_auditoria"
+      ]
+    }
+  ]
+}
