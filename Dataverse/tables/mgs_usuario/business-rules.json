@@ -1,0 +1,10 @@
+{
+  "rules": [
+    {
+      "name": "Correo Institucional Obligatorio",
+      "required": [
+        "mgs_correoinstitucional"
+      ]
+    }
+  ]
+}
