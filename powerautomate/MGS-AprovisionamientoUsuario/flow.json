@@ -1,0 +1,9 @@
+{
+  "name": "MGS - Aprovisionamiento Usuario",
+  "trigger": "Nuevo usuario Entra ID",
+  "actions": [
+    "Crear usuario Dataverse",
+    "Asignar Security Role",
+    "Enviar correo bienvenida"
+  ]
+}
