@@ -1,0 +1,11 @@
+{
+  "solution": "MiGestionSENA",
+  "publisher": "mgs",
+  "version": "1.0.0.0",
+  "requiredComponents": {
+    "choices": [...],
+    "tables": [...],
+    "roles": [...]
+  },
+  "validationChecklist": [...]
+}
