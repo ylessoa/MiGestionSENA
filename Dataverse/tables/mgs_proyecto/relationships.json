@@ -1,0 +1,9 @@
+{
+  "relationships": [
+    {
+      "schemaName": "mgs_Usuario_mgs_Proyecto",
+      "type": "ManyToOne",
+      "lookup": "mgs_responsableid"
+    }
+  ]
+}
