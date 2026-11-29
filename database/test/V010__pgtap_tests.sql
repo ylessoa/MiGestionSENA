@@ -403,7 +403,7 @@ SELECT mgs.fn_assert_column_definition(
 )
 $$,
 '42P01',
-'*Tabla.*no existe*',
+'*Tabla .*no existe*',
 'vista rechazada'
 );
 
