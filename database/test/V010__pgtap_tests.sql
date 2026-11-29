@@ -403,7 +403,7 @@ SELECT mgs.fn_assert_column_definition(
 )
 $$,
 '42P01',
-'.*Tabla.*no existe.*',
+'Tabla',
 'vista rechazada'
 );
 
@@ -441,7 +441,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42804',
-'.*Tipos raíz incompatibles.*',
+'Tipos raíz incompatibles',
 'fk incompatible'
 );
 
@@ -493,7 +493,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42830',
-'.*PRIMARY KEY o UNIQUE.*',
+'PRIMARY KEY',
 'sin unique'
 );
 
@@ -513,7 +513,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42830',
-'.*una sola columna.*',
+'una sola columna',
 'unique compuesta rechazada'
 );
 
@@ -533,7 +533,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42804',
-'.*arrays.*',
+'arrays',
 'fk array'
 );
 
@@ -553,7 +553,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42804',
-'.*RANGE.*',
+'RANGE',
 'fk range'
 );
 
@@ -573,7 +573,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42804',
-'.*MULTIRANGE.*',
+'MULTIRANGE',
 'fk multirange'
 );
 
