@@ -81,7 +81,7 @@ SELECT mgs.fn_assert_column_definition(
 )
 $$,
 '3F000',
-'^Esquema .* no existe$',
+'Esquema "schema_inexistente" no existe',
 'esquema inexistente'
 );
 
@@ -94,7 +94,7 @@ SELECT mgs.fn_assert_column_definition(
 )
 $$,
 '42P01',
-'^Tabla .* no existe$',
+'Tabla test_mgs_types.tabla_fantasma no existe',
 'tabla inexistente'
 );
 
@@ -107,7 +107,7 @@ SELECT mgs.fn_assert_column_definition(
 )
 $$,
 '42703',
-'^Columna .* no existe$',
+'Columna test_mgs_types.t_bigint.columna_fantasma no existe',
 'columna inexistente'
 );
 
@@ -120,7 +120,7 @@ SELECT mgs.fn_assert_column_definition(
 )
 $$,
 '22004',
-'^Parámetros obligatorios no pueden ser NULL$',
+'Parámetros obligatorios no pueden ser NULL',
 'parametros null'
 );
 
@@ -164,7 +164,7 @@ SELECT mgs.fn_assert_column_definition(
 )
 $$,
 '0A000',
-'.*utiliza dominio.*',
+'test_mgs_types.t_domain.id utiliza dominio',
 'dominio prohibido'
 );
 
@@ -230,7 +230,7 @@ SELECT mgs.fn_assert_column_definition(
 )
 $$,
 '0A000',
-'.*array.*',
+'test_mgs_types.t_text_array.etiquetas es array',
 'array prohibido'
 );
 
@@ -244,7 +244,7 @@ SELECT mgs.fn_assert_column_definition(
 )
 $$,
 '42804',
-'.*esperado.*',
+'test_mgs_types.t_uuid_array.ids es array de uuid, esperado pg_catalog.int8',
 'elemento array incorrecto'
 );
 
@@ -330,7 +330,7 @@ SELECT mgs.fn_assert_column_definition(
 )
 $$,
 '22023',
-'.*MULTIRANGE.*',
+'Tipo MULTIRANGE esperado',
 'range no es multirange'
 );
 
@@ -403,7 +403,7 @@ SELECT mgs.fn_assert_column_definition(
 )
 $$,
 '42P01',
-'Tabla',
+'Tabla test_mgs_types.v_test no existe',
 'vista rechazada'
 );
 
@@ -441,7 +441,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42804',
-'Tipos raíz incompatibles',
+'Tipos raíz incompatibles: padre=20 hijo=2950',
 'fk incompatible'
 );
 
@@ -493,7 +493,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42830',
-'PRIMARY KEY',
+'La columna test_mgs_types.parent_no_unique.id debe ser PRIMARY KEY o UNIQUE de una sola columna',
 'sin unique'
 );
 
@@ -513,7 +513,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42830',
-'una sola columna',
+'La columna test_mgs_types.parent_composite_unique.codigo debe ser PRIMARY KEY o UNIQUE de una sola columna',
 'unique compuesta rechazada'
 );
 
@@ -533,7 +533,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42804',
-'arrays',
+'Las claves foráneas no pueden definirse sobre arrays',
 'fk array'
 );
 
@@ -553,7 +553,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42804',
-'RANGE',
+'Las claves foráneas no pueden definirse sobre RANGE',
 'fk range'
 );
 
@@ -573,7 +573,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42804',
-'MULTIRANGE',
+'Las claves foráneas no pueden definirse sobre MULTIRANGE',
 'fk multirange'
 );
 
