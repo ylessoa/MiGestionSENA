@@ -72,7 +72,7 @@ $$,
 -- ERRORES METADATOS
 ----------------------------------------------------------
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_column_definition(
     'schema_inexistente',
@@ -85,7 +85,7 @@ $$,
 'esquema inexistente'
 );
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_column_definition(
     'test_mgs_types',
@@ -98,7 +98,7 @@ $$,
 'tabla inexistente'
 );
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_column_definition(
     'test_mgs_types',
@@ -111,7 +111,7 @@ $$,
 'columna inexistente'
 );
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_column_definition(
     NULL,
@@ -152,7 +152,7 @@ $$,
 'dominio anidado'
 );
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_column_definition(
     'test_mgs_types',
@@ -220,7 +220,7 @@ $$,
 'dominio array anidado'
 );
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_column_definition(
     p_schema=>'test_mgs_types',
@@ -234,7 +234,7 @@ $$,
 'array prohibido'
 );
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_column_definition(
     p_schema=>'test_mgs_types',
@@ -320,7 +320,7 @@ $$,
 'range'
 );
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_column_definition(
     p_schema=>'test_mgs_types',
@@ -394,7 +394,7 @@ $$,
 -- VISTA DEBE FALLAR
 ----------------------------------------------------------
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_column_definition(
     'test_mgs_types',
@@ -429,7 +429,7 @@ $$,
 -- FK INCOMPATIBLE
 ----------------------------------------------------------
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_fk_compatible(
     'test_mgs_types',
@@ -481,7 +481,7 @@ $$,
 -- FK SIN UNIQUE
 ----------------------------------------------------------
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_fk_compatible(
     'test_mgs_types',
@@ -501,7 +501,7 @@ $$,
 -- FK UNIQUE COMPUESTA
 ----------------------------------------------------------
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_fk_compatible(
     'test_mgs_types',
@@ -521,7 +521,7 @@ $$,
 -- FK ARRAY
 ----------------------------------------------------------
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_fk_compatible(
     'test_mgs_types',
@@ -541,7 +541,7 @@ $$,
 -- FK RANGE
 ----------------------------------------------------------
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_fk_compatible(
     'test_mgs_types',
@@ -561,7 +561,7 @@ $$,
 -- FK MULTIRANGE
 ----------------------------------------------------------
 
-SELECT throws_like(
+SELECT throws_ok(
 $$
 SELECT mgs.fn_assert_fk_compatible(
     'test_mgs_types',
