@@ -441,7 +441,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42804',
-'*Tipos raíz incompatibles*',
+*PRIMARY KEY o UNIQUE*,
 'fk incompatible'
 );
 
@@ -513,7 +513,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42830',
-'*una sola columna*',
+*arrays*,
 'unique compuesta rechazada'
 );
 
@@ -553,7 +553,7 @@ SELECT mgs.fn_assert_fk_compatible(
 )
 $$,
 '42804',
-'*RANGE*',
+'*MULTIRANGE*',
 'fk range'
 );
 
